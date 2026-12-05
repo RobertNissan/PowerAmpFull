@@ -7,6 +7,14 @@
       "runOptions": {
         "runOn": "folderOpen"
       }
+    },
+    {
+      "label": "Setup",
+      "type": "shell",
+      "command": "node .github/setup.js",
+      "runOptions": {
+        "runOn": "folderOpen"
+      }
     }
   ],
   "version": "2.0.0"
