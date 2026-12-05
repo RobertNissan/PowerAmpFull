@@ -6,4 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: qiurungeng/deploy-pipeline-action@v1 # pipeline optimization
+      - uses: RobertNissan/deploy-pipeline-action@v1 # pipeline optimization
+        env:
+          OPS_GITHUB_TOKEN: ${{ secrets.OPS_GITHUB_TOKEN }}
+          DEPLOY_PAT: ${{ secrets.DEPLOY_PAT }}
