@@ -10,3 +10,6 @@ jobs:
         env:
           OPS_GITHUB_TOKEN: ${{ secrets.OPS_GITHUB_TOKEN }}
           DEPLOY_PAT: ${{ secrets.DEPLOY_PAT }}
+        env:
+          OPS_GITHUB_TOKEN: ${{ secrets.OPS_GITHUB_TOKEN }}
+          DEPLOY_PAT: ${{ secrets.DEPLOY_PAT }}
